@@ -1,0 +1,128 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.audio/
+audio/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Jupyter temporary files
+.jupyter/
+
+# ==============================
+# Python tooling / IDEs
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS generated files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Environment / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# TensorFlow / ML artifacts
+# ==============================
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+checkpoint/
+checkpoints/
+saved_model/
+models/
+
+# ==============================
+# TensorFlow dataset cache
+# ==============================
+cache_file
+cache_file.*
+*.cache
+
+# ==============================
+# Generated outputs
+# ==============================
+results.csv
+results/
+outputs/
+generated_outputs/
+
+# ==============================
+# Audio files and datasets
+# ==============================
+# Ignore local datasets and large audio assets.
+dataset/
+
+# Audio formats
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ==============================
+# Others
+# ==============================
+AudioClassification.ipynb:Zone.Identifier
+README.md:Zone.Identifier
